@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>AthLog ローカル版</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>AthLog ローカル版</h1>
+    <div id="team-section">
+        <label>チームID: <input type="text" id="teamId"></label>
+        <button onclick="changeTeam()">チーム切替</button>
+    </div>
+    <div id="athlete-section">
+        <label>選手名: <input type="text" id="athleteName"></label>
+        <button onclick="addAthlete()">追加</button>
+    </div>
+    <div id="view-switch">
+        <button onclick="setView('week')">週表示</button>
+        <button onclick="setView('month')">月表示</button>
+    </div>
+    <div id="display"></div>
+    <script src="script.js"></script>
+</body>
+</html>
